@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoPWA UTXJ</title>
+  <meta name="theme-color" content="#0d9488">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>GeoPWA UTXJ</h1>
+    <p>Práctica Semana 13 · Acceso al dispositivo</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="botones">
+        <button id="btn-ubicar">Obtener Ubicación</button>
+        <button id="btn-seguir" class="secundario">Iniciar seguimiento</button>
+        <button id="btn-vibrar" class="secundario" disabled>Vibrar</button>
+      </div>
+      <p id="coordenadas">Esperando coordenadas...</p>
+      <p id="estado" class="estado" role="status"></p>
+    </section>
+
+    <div id="mapa" aria-label="Mapa interactivo"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
